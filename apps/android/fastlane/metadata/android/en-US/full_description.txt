@@ -1,0 +1,17 @@
+Cue: Screen & Share connects your phone to a Mac through the Screen Sharing built into macOS. Nothing to install on the Mac, no account, no cloud. Turn on Screen Sharing in System Settings › General › Sharing, add the Mac, and a tap on its account logs you in.
+
+Your Macs
+Keep the Macs you use, each with its accounts: a session of the account's own, beside anyone using the Mac, or the screen of the person at the Mac, in Adaptive quality for smooth motion or Full for lossless detail. Find a Mac on your network in Android's own picker. A password is saved only if you ask for it, sealed with a key of the phone's Keystore. The first connection shows the Mac's key, and later ones are checked against it.
+
+During a session
+The Mac's picture fills the screen, and the screen works as the Mac's trackpad: tap to click, tap with two fingers for a right click, touch and hold to drag, move two fingers to scroll, swipe three fingers up for Mission Control and sideways between spaces, pinch to zoom the picture. The phone's keyboard types on the Mac, Czech letters and emoji included, with a bar for ⌘, ⌥, ⌃, ⇧, esc, tab and the arrows. When the Mac has two displays, you choose which one to show.
+
+Waking a Mac
+Enter a Mac's hardware address, and connecting wakes it with Wake-on-LAN on the network where the app found it, trying again while it wakes.
+
+Privacy
+No account, no ads, no analytics. The session is always encrypted, and the app talks only to your Macs. It asks to reach devices on your local network only when it connects to a Mac there; a Mac reached through a VPN needs no permission. Outside your home, connect through a VPN and never expose Screen Sharing to the internet.
+
+Requires Android 17 or newer, and a Mac with Apple silicon and macOS 27 or newer. Free software under GPL-3.0-or-later. On the Mac you connect to, the companion app Cue: Detect & Display keeps its displays at the sizes you set.
+
+Cue: Screen & Share is not affiliated with Apple. Mac and macOS are trademarks of Apple Inc.

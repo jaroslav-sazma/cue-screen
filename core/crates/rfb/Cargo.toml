@@ -1,0 +1,30 @@
+[package]
+name = "cue-rfb"
+description = "Sans-IO engine for the RFB 003.889 protocol of macOS Screen Sharing"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+aes.workspace = true
+crypto-bigint.workspace = true
+flate2.workspace = true
+# Not used directly: listed so that the HMAC inside pbkdf2 gets the zeroize feature.
+hmac.workspace = true
+pbkdf2.workspace = true
+rand_core.workspace = true
+rsa.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+thiserror.workspace = true
+zeroize.workspace = true
+
+[dev-dependencies]
+hex.workspace = true
+
+[lints]
+workspace = true

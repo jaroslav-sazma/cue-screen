@@ -1,0 +1,1 @@
+First release: connect to your Macs through the Screen Sharing built into macOS, with the phone as the Mac's trackpad and keyboard, a list of your Macs and their accounts, Wake-on-LAN and the Macs nearby in Android's picker.

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Cue: Screen &amp; Share</string>
+
+    <string name="connect_title">Connect to another Mac</string>
+    <string name="field_host">Name or address</string>
+    <string name="field_host_note">Such as mac.local or an IP address.</string>
+    <string name="field_port">Port</string>
+    <string name="field_port_note">Left empty, 5900.</string>
+    <string name="field_user">User name</string>
+    <string name="field_password">Password</string>
+    <string name="field_password_saved">Saved on this device. Leave it empty to use it.</string>
+    <string name="save_password">Save the password on this device</string>
+    <string name="save_password_note">Sealed with a key that never leaves this device’s Keystore. Turned off, a saved password is forgotten at the next connection.</string>
+    <string name="session_title">Session</string>
+    <string name="session_own">My own session</string>
+    <string name="session_console">Share the screen</string>
+    <string name="session_own_note">Logs in to a session of the account’s own, beside anyone at the Mac.</string>
+    <string name="session_console_note">Shows the screen of the person at the Mac, who has to accept.</string>
+    <string name="quality_title">Quality</string>
+    <string name="quality_adaptive">Adaptive</string>
+    <string name="quality_full">Full</string>
+    <string name="quality_adaptive_note">Smooth motion.</string>
+    <string name="quality_full_note">Lossless, slower to redraw.</string>
+    <string name="connect">Connect</string>
+
+    <string name="problem_no_host">Enter the name or address of the Mac.</string>
+    <string name="problem_invalid_host">This is not the name or address of a Mac.</string>
+    <string name="problem_invalid_port">The port must be a number from 1 to 65535.</string>
+    <string name="problem_no_user">Enter the user name of an account on the Mac.</string>
+    <string name="problem_user_too_long">The user name is too long: Screen Sharing takes at most 234 characters, fewer with accented letters.</string>
+    <string name="problem_user_too_long_for_own_session">A session of your own takes a user name of at most 63 characters, fewer with accented letters.</string>
+    <string name="problem_password_too_long_for_own_session">A session of your own takes a password of at most 63 characters, fewer with accented letters.</string>
+
+    <string name="end_disconnected">Disconnected.</string>
+    <string name="end_wrong_credentials">The user name or password is wrong, or the account may not use Screen Sharing on this Mac.</string>
+    <string name="end_not_permitted">The password is right, but the account may not use Screen Sharing on this Mac.</string>
+    <string name="end_key_changed">This Mac presented a different key than before. It may have been set up again, or another computer answers in its place. Connect only if you know why its key changed.</string>
+    <string name="end_key_not_trusted">The Mac’s key was not trusted, so neither the user name nor the password was sent to it.</string>
+    <string name="end_not_the_mac">The computer could not prove that it knows the account’s password, so it is not the Mac it claims to be.</string>
+    <string name="end_unreachable">The Mac could not be reached. Check its name or address, and that Screen Sharing is turned on.</string>
+    <string name="end_not_found">No Mac could be found under this name. Check the name or the address.</string>
+    <string name="end_timed_out">The Mac did not answer in time.</string>
+    <string name="end_declined">The Mac declined the session.</string>
+    <string name="end_not_offered">The Mac does not offer this kind of session.</string>
+    <string name="end_ended_at_the_mac">The session was ended at the Mac.</string>
+    <string name="end_connection_lost">The connection to the Mac was lost.</string>
+    <string name="end_incompatible">The computer at this address does not offer the Screen Sharing of macOS.</string>
+    <string name="end_misunderstood">The Mac sent something Cue: Screen &amp; Share does not understand, so the session ended.</string>
+    <string name="end_fell_behind">This device could not keep up with the picture the Mac sent, so the session ended.</string>
+    <string name="end_internal_error">Cue: Screen &amp; Share failed unexpectedly and ended the session.</string>
+    <string name="end_failed">The session failed (error %1$d).</string>
+    <string name="end_saved_password_refused">The Mac did not accept the password saved on this device, so it was removed.</string>
+    <string name="end_saved_password_unreadable">The password saved on this device could not be read, so it was removed. Type it to connect.</string>
+    <string name="end_saved_password_unavailable">The password saved on this device could not be read just now. Try again, or type the password to connect.</string>
+    <string name="forget_key">Forget the saved key</string>
+    <string name="local_network_note">Cue: Screen &amp; Share may not reach devices on the local network. If the Mac is on this network, allow it in the app’s settings; a Mac reached through a VPN needs nothing.</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="state_waking">Waking the Mac…</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_logging_in">Logging in…</string>
+    <string name="state_logging_in_own">Logging in to a session of your own…</string>
+    <string name="state_awaiting_approval">Waiting for the person at the Mac to accept…</string>
+    <string name="state_streaming">Connected</string>
+    <string name="state_not_responding">The Mac is not responding.</string>
+
+    <string name="trust_title">Trust this Mac?</string>
+    <string name="trust_message">This is the first connection to %1$s. This Mac’s key is below. Later connections are checked against this key, so trust it only if you expect this Mac at this address.</string>
+    <string name="trust">Trust</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="disconnect">Disconnect</string>
+    <string name="session_password_not_saved">The password could not be saved on this device, so you will need to type it next time.</string>
+    <string name="session_disconnect_title">Disconnect from the Mac?</string>
+    <string name="session_display_main">Main display</string>
+    <string name="session_display_other">Display %1$d</string>
+    <string name="session_display_choose">Display</string>
+    <!-- Display sizes run to hundreds of points: a plural would never pick another form. -->
+    <string name="session_display_points" tools:ignore="PluralsCandidate">%1$d × %2$d points</string>
+    <!-- A display's sides run to thousands of pixels. -->
+    <string name="session_too_large" tools:ignore="PluralsCandidate">This display of the Mac is %1$d × %2$d pixels, more than this device can draw (%3$d pixels a side). Choose another display, or a lower resolution on the Mac.</string>
+    <string name="session_no_renderer">This device cannot draw the Mac’s picture: it has no OpenGL ES 3.</string>
+
+    <string name="reconnect_title">Connect again?</string>
+    <string name="reconnect_message">The session ended when you left Cue: Screen &amp; Share. Type the password of %1$s on %2$s to connect again.</string>
+
+    <string name="keyboard_show">Show the keyboard</string>
+    <string name="key_command">Command</string>
+    <string name="key_option">Option</string>
+    <string name="key_control">Control</string>
+    <string name="key_shift">Shift</string>
+    <string name="key_escape">Escape</string>
+    <string name="key_tab">Tab</string>
+    <string name="key_left">Left arrow</string>
+    <string name="key_up">Up arrow</string>
+    <string name="key_down">Down arrow</string>
+    <string name="key_right">Right arrow</string>
+    <string name="key_off">Off</string>
+    <string name="key_once">On for the next key</string>
+    <string name="key_locked">Locked</string>
+    <string name="key_lock">Lock</string>
+    <!-- The keycaps of a Mac's keyboard. -->
+    <string name="key_command_symbol" translatable="false">⌘</string>
+    <string name="key_option_symbol" translatable="false">⌥</string>
+    <string name="key_control_symbol" translatable="false">⌃</string>
+    <string name="key_shift_symbol" translatable="false">⇧</string>
+    <string name="key_escape_label" translatable="false">esc</string>
+    <string name="key_tab_label" translatable="false">tab</string>
+    <string name="key_left_symbol" translatable="false">←</string>
+    <string name="key_up_symbol" translatable="false">↑</string>
+    <string name="key_down_symbol" translatable="false">↓</string>
+    <string name="key_right_symbol" translatable="false">→</string>
+
+    <string name="macs_title">Your Macs</string>
+    <string name="macs_add">Add a Mac</string>
+    <string name="macs_connect_other">Connect to another Mac</string>
+    <string name="macs_empty_title">No Macs yet</string>
+    <string name="macs_empty_note">Add the Macs you connect to, each with the accounts you use on it. A tap on an account then connects.</string>
+    <string name="more_options">More options</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="remove">Remove</string>
+    <!-- Between the parts of an account's summary, such as "My own session · Adaptive". -->
+    <string name="list_separator" translatable="false">" · "</string>
+    <string name="address_with_port">%1$s, port %2$d</string>
+    <string name="mac_edit_named">Edit %1$s</string>
+    <string name="account_edit_named">Edit the account %1$s</string>
+    <string name="connect_as">connect as %1$s to %2$s</string>
+    <string name="account_add">Add an account</string>
+    <string name="account_password_saved">Password saved</string>
+
+    <string name="prompt_title">Connect to %1$s</string>
+    <string name="prompt_message">Type the password of %1$s.</string>
+    <string name="prompt_message_saves">Type the password of %1$s. It is saved on this device once the Mac accepts it.</string>
+
+    <string name="mac_add_title">Add a Mac</string>
+    <string name="mac_edit_title">Edit the Mac</string>
+    <string name="mac_add">Add</string>
+    <string name="mac_find">Find a Mac on this network</string>
+    <string name="mac_find_note">Android lists the Macs that offer Screen Sharing here. The one you choose fills in the fields below; Cue: Screen &amp; Share sees no other.</string>
+    <string name="mac_find_failed">The Mac you chose could not be read from the network. Enter its name or address below.</string>
+    <string name="mac_section">The Mac</string>
+    <string name="mac_name">Name</string>
+    <string name="mac_name_note">Shown in the list. Left empty, the address is shown.</string>
+    <string name="mac_address_note">Such as mac.local or an IP address, with :port if it is not 5900.</string>
+    <string name="mac_address_taken">Another of your Macs is at this address.</string>
+    <string name="account_section">Account</string>
+    <string name="wake_section">Waking the Mac</string>
+    <string name="wake_hardware">Hardware address</string>
+    <string name="wake_hardware_note">Optional. On the Mac: System Settings › Network › its Ethernet or Wi-Fi › Details › Hardware.</string>
+    <string name="wake_hardware_invalid">The hardware address is six pairs of hex digits, such as a4:83:e7:01:02:03.</string>
+    <string name="wake_bonjour">Bonjour name</string>
+    <string name="wake_bonjour_note">The name the Mac gives itself on the network. Found by the search above.</string>
+    <string name="wake_bonjour_invalid">A Bonjour name has at most 63 bytes, fewer with accented letters.</string>
+    <string name="wake_note">With a hardware address, connecting wakes a sleeping Mac with Wake-on-LAN, but only on the network where Cue: Screen &amp; Share found the Mac after a connection there. While the Mac wakes, Cue: Screen &amp; Share keeps trying for 45 seconds, and does so for a Mac with a Bonjour name too, which a Bonjour Sleep Proxy on its network, such as an Apple TV or a HomePod, may wake.</string>
+    <string name="mac_remove">Remove this Mac</string>
+    <string name="mac_remove_title">Remove %1$s?</string>
+    <string name="mac_remove_message">Its accounts go with it, and so do their saved passwords and the Mac’s trusted key.</string>
+
+    <string name="account_add_title">Add an account</string>
+    <string name="account_edit_title">Edit the account</string>
+    <string name="account_of">An account on %1$s.</string>
+    <string name="account_save_password_note">The password you type when you connect is saved once the Mac accepts it, sealed with a key that never leaves this device’s Keystore.</string>
+    <string name="account_save_password_saved">A password is saved on this device. Turned off, it is forgotten.</string>
+    <string name="account_user_taken">This Mac already has an account with this user name.</string>
+    <string name="account_remove">Remove this account</string>
+    <string name="account_remove_title">Remove the account %1$s?</string>
+    <string name="account_remove_message">Its saved password goes with it.</string>
+
+    <string name="connect_add_to_macs">Add to your Macs</string>
+    <string name="connect_add_to_macs_note">Keeps the Mac and this account in the list, to connect with a tap.</string>
+
+    <string name="about_title">About Cue: Screen &amp; Share</string>
+    <string name="about_version">Version %1$s (%2$d)</string>
+    <string name="about_intro">The Android app of Cue: Screen &amp; Share, a client for the Screen Sharing built into macOS. Free software under the GNU General Public License, version 3 or later. It collects nothing and sends nothing to the developer.</string>
+    <string name="about_source">Source code</string>
+    <string name="about_source_note">On GitHub, with the documentation</string>
+    <string name="about_privacy">Privacy policy</string>
+    <string name="about_privacy_note">What the app stores and sends</string>
+    <string name="licenses_title">Open-source licenses</string>
+    <string name="licenses_note">Cue: Screen &amp; Share and what it is built from</string>
+    <string name="licenses_intro">Cue: Screen &amp; Share and what it is built from, each under its own license. Tap one to read it in full.</string>
+    <string name="licenses_missing">This license text is missing from the app. It is in the source repository.</string>
+    <string name="licenses_notice_title">Notices and additional terms</string>
+    <string name="licenses_notice_covers">Copyright, the names of Cue:, the third-party material</string>
+    <string name="licenses_gpl_title">GNU General Public License v3.0</string>
+    <string name="licenses_gpl_covers">Cue: Screen &amp; Share itself, version 3 or any later version</string>
+    <string name="licenses_crates_title">The Rust crates of the core</string>
+    <string name="licenses_crates_covers">Each crate with its version, license and notices</string>
+    <string name="licenses_apache_title">Apache License 2.0</string>
+    <string name="licenses_apache_covers">AndroidX with Jetpack Compose, Kotlin, kotlinx, Okio, Guava’s ListenableFuture, JSpecify, JetBrains Java Annotations, and Rust crates</string>
+    <string name="licenses_mit_title">MIT License</string>
+    <string name="licenses_mit_covers">Rust crates, and the code adapted from zDesk and OpenSSC</string>
+    <string name="licenses_bsd_title">BSD 3-Clause License</string>
+    <string name="licenses_bsd_covers">subtle, a Rust crate of the core</string>
+    <string name="licenses_unicode_title">Unicode License v3</string>
+    <string name="licenses_unicode_covers">The Unicode data of unicode-ident, which the core is built with</string>
+    <string name="licenses_zlib_title">zlib License</string>
+    <string name="licenses_zlib_covers">zlib, built into the core only where a system has none; this app uses Android’s</string>
+</resources>

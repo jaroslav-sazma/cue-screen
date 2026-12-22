@@ -1,0 +1,418 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ is larger than %lld × %lld pixels." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ je větší než %2$lld × %3$lld pixelů."
+          }
+        }
+      }
+    },
+    "%@ is smaller than %lld × %lld points." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ je menší než %2$lld × %3$lld bodů."
+          }
+        }
+      }
+    },
+    "%@ needs a scale of 1× or 2×." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ potřebuje měřítko 1× nebo 2×."
+          }
+        }
+      }
+    },
+    "%@ needs an even number of pixels in both directions." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ potřebuje v obou směrech sudý počet pixelů."
+          }
+        }
+      }
+    },
+    "%lld virtual displays are in use." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld virtual display is in use."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld virtual displays are in use."
+                }
+              }
+            }
+          }
+        },
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Používá se %lld virtuální displej."
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Používají se %lld virtuální displeje."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Používá se %lld virtuálního displeje."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Používá se %lld virtuálních displejů."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "2× (Retina)" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2× (Retina)"
+          }
+        }
+      }
+    },
+    "A monitor is in use; the virtual displays have stepped aside." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Používá se monitor; virtuální displeje ustoupily."
+          }
+        }
+      }
+    },
+    "Apply" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použít"
+          }
+        }
+      }
+    },
+    "Choose one or two virtual displays." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zvolte jeden nebo dva virtuální displeje."
+          }
+        }
+      }
+    },
+    "Height" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Výška"
+          }
+        }
+      }
+    },
+    "Main" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hlavní"
+          }
+        }
+      }
+    },
+    "Main display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hlavní displej"
+          }
+        }
+      }
+    },
+    "Monitor" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitor"
+          }
+        }
+      }
+    },
+    "No virtual display is in use." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nepoužívá se žádný virtuální displej."
+          }
+        }
+      }
+    },
+    "Number of virtual displays" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počet virtuálních displejů"
+          }
+        }
+      }
+    },
+    "One" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden"
+          }
+        }
+      }
+    },
+    "Only an administrator can change these settings." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toto nastavení může měnit jen správce."
+          }
+        }
+      }
+    },
+    "Restore Defaults" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obnovit výchozí"
+          }
+        }
+      }
+    },
+    "Revert" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahodit změny"
+          }
+        }
+      }
+    },
+    "Saved. This session runs in the background, so its displays change after you log out and log in again; the session at the Mac's screen gets the new sizes at once." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uloženo. Tato relace běží na pozadí, takže se její displeje změní až po odhlášení a novém přihlášení; relace u obrazovky Macu dostane nové velikosti hned."
+          }
+        }
+      }
+    },
+    "Scale" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Měřítko"
+          }
+        }
+      }
+    },
+    "Second display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druhý displej"
+          }
+        }
+      }
+    },
+    "Sizes in points, as the Mac you connect from shows them in System Settings › Displays." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Velikosti v bodech, jak je ukazuje Mac, ze kterého se připojujete, v Nastavení systému › Monitory."
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stav"
+          }
+        }
+      }
+    },
+    "The background agent is not running." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent na pozadí neběží."
+          }
+        }
+      }
+    },
+    "The main display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hlavní displej"
+          }
+        }
+      }
+    },
+    "The saved settings are invalid; the defaults are in use." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložené nastavení je neplatné; používají se výchozí hodnoty."
+          }
+        }
+      }
+    },
+    "The second display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druhý displej"
+          }
+        }
+      }
+    },
+    "The settings could not be saved: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastavení se nepodařilo uložit: %@"
+          }
+        }
+      }
+    },
+    "The settings folder is missing. Install Cue: Detect & Display with its installer." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chybí složka s nastavením. Nainstalujte Cue: Detect & Display jeho instalátorem."
+          }
+        }
+      }
+    },
+    "This session runs in the background; the agent of the user at the screen takes care of the displays." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tato relace běží na pozadí; o displeje se stará agent uživatele, který je u obrazovky."
+          }
+        }
+      }
+    },
+    "Two" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dva"
+          }
+        }
+      }
+    },
+    "Users logged in in the background get changed sizes after they log out and in again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uživatelé přihlášení na pozadí dostanou změněné velikosti až po odhlášení a novém přihlášení."
+          }
+        }
+      }
+    },
+    "Virtual Displays" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virtuální displeje"
+          }
+        }
+      }
+    },
+    "Virtual display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virtuální displej"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šířka"
+          }
+        }
+      }
+    },
+    "macOS stand-in display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Náhradní displej macOS"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

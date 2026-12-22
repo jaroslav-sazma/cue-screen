@@ -1,0 +1,1346 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ – Main Display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ – hlavní displej"
+          }
+        }
+      }
+    },
+    "%@ – Second Display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ – druhý displej"
+          }
+        }
+      }
+    },
+    "A Bonjour name has at most 63 bytes." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název Bonjour má nejvýše 63 bajtů."
+          }
+        }
+      }
+    },
+    "A Mac holds no more than 32 accounts." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac může mít nejvýše 32 účtů."
+          }
+        }
+      }
+    },
+    "A name such as mac.local or an IP address, with :port if it is not 5900." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název, například mac.local, nebo IP adresa; s :port, pokud port není 5900."
+          }
+        }
+      }
+    },
+    "A saved password could not be moved to the account's new name, so it is asked for when you connect." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložené heslo se nepodařilo přesunout k novému názvu účtu, proto ho zadáte při připojení."
+          }
+        }
+      }
+    },
+    "A session of my own" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vlastní relace"
+          }
+        }
+      }
+    },
+    "A session of your own takes a password of at most 63 characters, fewer with accented letters." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro vlastní relaci smí mít heslo nejvýše 63 znaků, se znaky s diakritikou méně."
+          }
+        }
+      }
+    },
+    "A session of your own takes a user name of at most 63 characters, fewer with accented letters." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro vlastní relaci smí mít uživatelské jméno nejvýše 63 znaků, se znaky s diakritikou méně."
+          }
+        }
+      }
+    },
+    "Account" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Účet"
+          }
+        }
+      }
+    },
+    "Actions for %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akce pro %@"
+          }
+        }
+      }
+    },
+    "Adaptive: smooth motion" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaptivní: plynulý pohyb"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat"
+          }
+        }
+      }
+    },
+    "Add a Mac with Screen Sharing turned on, then connect to it with one click." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidejte Mac se zapnutým Sdílením obrazovky a pak se k němu připojíte jedním kliknutím."
+          }
+        }
+      }
+    },
+    "Add a Mac…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat Mac…"
+          }
+        }
+      }
+    },
+    "Add an Account…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat účet…"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresa"
+          }
+        }
+      }
+    },
+    "Allow Accessibility?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Povolit Zpřístupnění?"
+          }
+        }
+      }
+    },
+    "Asked when connecting" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadáte při připojení"
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaticky"
+          }
+        }
+      }
+    },
+    "Automatically, one monitor here shows the Mac's main display, and two or more show its second display too, each on a monitor of its own." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automaticky: při jednom monitoru se zobrazí hlavní displej Macu, při dvou a více i jeho druhý displej, každý na vlastním monitoru."
+          }
+        }
+      }
+    },
+    "Before it disconnects, and before this Mac goes to sleep, Cue Screen presses Control-Command-Q on the Mac, the shortcut that locks its screen. A connection that is lost cannot lock it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Před odpojením a před uspáním tohoto Macu stiskne Cue Screen na Macu Control-Command-Q, zkratku, která zamkne jeho obrazovku. Ztracené spojení ji zamknout nemůže."
+          }
+        }
+      }
+    },
+    "Bonjour name" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název Bonjour"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrušit"
+          }
+        }
+      }
+    },
+    "Connect" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připojit"
+          }
+        }
+      }
+    },
+    "Connected to %@." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připojeno: %@."
+          }
+        }
+      }
+    },
+    "Connecting wakes a sleeping Mac: through the Bonjour Sleep Proxy of an Apple TV or HomePod on its network, and with Wake-on-LAN to its hardware address, which Cue Screen learns by itself when the Mac is on the same network. Wake-on-LAN goes only to the network where Cue Screen last found the Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připojení probudí spící Mac: přes Bonjour Sleep Proxy zařízení Apple TV nebo HomePod v jeho síti a pomocí Wake-on-LAN na jeho hardwarovou adresu, kterou Cue Screen zjistí sám, když je Mac ve stejné síti. Wake-on-LAN jde jen do sítě, ve které Cue Screen Mac naposledy našel."
+          }
+        }
+      }
+    },
+    "Connecting…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připojování…"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokračovat"
+          }
+        }
+      }
+    },
+    "Cue Screen does not have the Accessibility permission, so the gestures stay with this Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Screen nemá oprávnění Zpřístupnění, a gesta proto zůstávají na tomto Macu."
+          }
+        }
+      }
+    },
+    "Cue Screen failed unexpectedly and ended the session." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplikace Cue Screen neočekávaně selhala a relaci ukončila."
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odpojit"
+          }
+        }
+      }
+    },
+    "Disconnected." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odpojeno."
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřít"
+          }
+        }
+      }
+    },
+    "Displays" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displeje"
+          }
+        }
+      }
+    },
+    "Edit Account…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upravit účet…"
+          }
+        }
+      }
+    },
+    "Edit Mac…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upravit Mac…"
+          }
+        }
+      }
+    },
+    "Enter the name or address of the Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadejte název nebo adresu Macu."
+          }
+        }
+      }
+    },
+    "Enter the user name of an account on the Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadejte uživatelské jméno účtu na Macu."
+          }
+        }
+      }
+    },
+    "Forget the Saved Key" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapomenout uložený klíč"
+          }
+        }
+      }
+    },
+    "Full: lossless, slower to redraw" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plná: bezeztrátová, pomaleji se překresluje"
+          }
+        }
+      }
+    },
+    "Hardware address" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hardwarová adresa"
+          }
+        }
+      }
+    },
+    "If you have just allowed it, Cue Screen may see the permission only after it is relaunched." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokud jste oprávnění právě udělili, aplikace Cue Screen o něm možná bude vědět až po novém spuštění."
+          }
+        }
+      }
+    },
+    "Input Monitoring is turned off for Cue Screen, and macOS may keep the gestures from it. Turn it on to send them." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sledování vstupu je pro Cue Screen vypnuté a macOS mu gesta nemusí předat. Chcete-li je posílat, zapněte ho."
+          }
+        }
+      }
+    },
+    "Its saved passwords are removed from the Keychain too." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z Klíčenky se odstraní i jeho uložená hesla."
+          }
+        }
+      }
+    },
+    "Keys go to a password field on the Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klávesy jdou do pole pro heslo na Macu."
+          }
+        }
+      }
+    },
+    "Learned after the first connection" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zjistí se po prvním připojení"
+          }
+        }
+      }
+    },
+    "Lock the Mac's screen when disconnecting" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Při odpojení zamknout obrazovku Macu"
+          }
+        }
+      }
+    },
+    "Locking the Mac's screen…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamykání obrazovky Macu…"
+          }
+        }
+      }
+    },
+    "Logging in to a session of your own…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přihlašování do vlastní relace…"
+          }
+        }
+      }
+    },
+    "Logging in…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přihlašování…"
+          }
+        }
+      }
+    },
+    "Looking for Macs with Screen Sharing on this network…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hledání Maců se Sdílením obrazovky v této síti…"
+          }
+        }
+      }
+    },
+    "Macs Nearby" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Macy v okolí"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název"
+          }
+        }
+      }
+    },
+    "No Mac could be found under this name. Check the name or the address." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pod tímto názvem se žádný Mac nenašel. Zkontrolujte název nebo adresu."
+          }
+        }
+      }
+    },
+    "No Macs Yet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatím žádné Macy"
+          }
+        }
+      }
+    },
+    "No accounts yet." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatím žádné účty."
+          }
+        }
+      }
+    },
+    "Not on this network" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Není v této síti"
+          }
+        }
+      }
+    },
+    "Only the main display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jen hlavní displej"
+          }
+        }
+      }
+    },
+    "Only the second display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jen druhý displej"
+          }
+        }
+      }
+    },
+    "Open Accessibility Settings" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít nastavení Zpřístupnění"
+          }
+        }
+      }
+    },
+    "Open Input Monitoring Settings" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít nastavení Sledování vstupu"
+          }
+        }
+      }
+    },
+    "Open Paste from Other Apps Settings" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít nastavení Vkládání z jiných aplikací"
+          }
+        }
+      }
+    },
+    "Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo"
+          }
+        }
+      }
+    },
+    "Quality" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kvalita"
+          }
+        }
+      }
+    },
+    "Relaunch Cue Screen" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spustit Cue Screen znovu"
+          }
+        }
+      }
+    },
+    "Relaunching ends the sessions that are open." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nové spuštění ukončí otevřené relace."
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit"
+          }
+        }
+      }
+    },
+    "Remove %@?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit %@?"
+          }
+        }
+      }
+    },
+    "Remove Account…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit účet…"
+          }
+        }
+      }
+    },
+    "Remove Mac…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit Mac…"
+          }
+        }
+      }
+    },
+    "Remove the account %@?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit účet %@?"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložit"
+          }
+        }
+      }
+    },
+    "Save the password in the Keychain" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložit heslo do Klíčenky"
+          }
+        }
+      }
+    },
+    "Saved in the Keychain" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uloženo v Klíčence"
+          }
+        }
+      }
+    },
+    "Send Mission Control and space-switching gestures to the Mac" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posílat na Mac gesta Mission Control a přepínání ploch"
+          }
+        }
+      }
+    },
+    "Session" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relace"
+          }
+        }
+      }
+    },
+    "Share the clipboard with the Mac" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sdílet schránku s Macem"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit"
+          }
+        }
+      }
+    },
+    "Show Your Macs" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit vaše Macy"
+          }
+        }
+      }
+    },
+    "Show the Main Display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit hlavní displej"
+          }
+        }
+      }
+    },
+    "Show the Second Display" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit druhý displej"
+          }
+        }
+      }
+    },
+    "Some saved passwords could not be removed from the Keychain. They stay on this Mac, where only Cue Screen can read them." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Některá uložená hesla se nepodařilo odstranit z Klíčenky. Zůstávají v tomto Macu, kde je může číst jen Cue Screen."
+          }
+        }
+      }
+    },
+    "The Mac could not be found on this network." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac se v této síti nepodařilo najít."
+          }
+        }
+      }
+    },
+    "The Mac could not be reached. Check its name or address, and that Screen Sharing is turned on." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac se nepodařilo zastihnout. Zkontrolujte jeho název nebo adresu a zda je na něm zapnuté Sdílení obrazovky."
+          }
+        }
+      }
+    },
+    "The Mac declined the session." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac relaci odmítl."
+          }
+        }
+      }
+    },
+    "The Mac did not accept the password saved in the Keychain." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac nepřijal heslo uložené v Klíčence."
+          }
+        }
+      }
+    },
+    "The Mac did not answer in time." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac neodpověděl včas."
+          }
+        }
+      }
+    },
+    "The Mac does not offer this kind of session." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac tento druh relace nenabízí."
+          }
+        }
+      }
+    },
+    "The Mac is not responding." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac neodpovídá."
+          }
+        }
+      }
+    },
+    "The Mac sent something Cue Screen does not understand, so the session ended." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac poslal něco, čemu aplikace Cue Screen nerozumí, a proto relace skončila."
+          }
+        }
+      }
+    },
+    "The Mac's key was not trusted, so neither the user name nor the password was sent to it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klíč Macu nebyl přijat jako důvěryhodný, a proto mu nebylo posláno uživatelské jméno ani heslo."
+          }
+        }
+      }
+    },
+    "The Mac's screen may not be locked." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obrazovka Macu možná není zamčená."
+          }
+        }
+      }
+    },
+    "The computer at this address does not offer the Screen Sharing of macOS." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počítač na této adrese nenabízí Sdílení obrazovky systému macOS."
+          }
+        }
+      }
+    },
+    "The computer could not prove that it knows the account's password, so it is not the Mac it claims to be." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počítač nedokázal prokázat, že zná heslo účtu, takže to není Mac, za který se vydává."
+          }
+        }
+      }
+    },
+    "The connection to the Mac was lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spojení s Macem se přerušilo."
+          }
+        }
+      }
+    },
+    "The hardware address is six pairs of hex digits, such as a4:83:e7:01:02:03." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hardwarová adresa je šest dvojic šestnáctkových číslic, například a4:83:e7:01:02:03."
+          }
+        }
+      }
+    },
+    "The list holds no more than 256 Macs." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seznam pojme nejvýše 256 Maců."
+          }
+        }
+      }
+    },
+    "The list of your Macs could not be read. It is kept aside when you next change the list." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seznam vašich Maců se nepodařilo přečíst. Při jeho příští změně se odloží stranou."
+          }
+        }
+      }
+    },
+    "The list of your Macs could not be saved." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seznam vašich Maců se nepodařilo uložit."
+          }
+        }
+      }
+    },
+    "The password could not be saved in the Keychain." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo se nepodařilo uložit do Klíčenky."
+          }
+        }
+      }
+    },
+    "The password is right, but the account may not use Screen Sharing on this Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo je správné, ale účet nesmí na tomto Macu používat Sdílení obrazovky."
+          }
+        }
+      }
+    },
+    "The password of %@ on %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo účtu %1$@ na Macu %2$@"
+          }
+        }
+      }
+    },
+    "The password saved in the Keychain could not be read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo uložené v Klíčence se nepodařilo přečíst."
+          }
+        }
+      }
+    },
+    "The port after the colon must be a number from 1 to 65535." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Port za dvojtečkou musí být číslo od 1 do 65535."
+          }
+        }
+      }
+    },
+    "The screen of the person at the Mac" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obrazovka osoby u Macu"
+          }
+        }
+      }
+    },
+    "The session failed (error %u)." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relace selhala (chyba %u)."
+          }
+        }
+      }
+    },
+    "The session was ended at the Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relace byla ukončena na Macu."
+          }
+        }
+      }
+    },
+    "The user name is too long: Screen Sharing takes at most 234 characters, fewer with accented letters." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uživatelské jméno je příliš dlouhé: Sdílení obrazovky přijme nejvýše 234 znaků, se znaky s diakritikou méně."
+          }
+        }
+      }
+    },
+    "The user name or password is wrong, or the account may not use Screen Sharing on this Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uživatelské jméno nebo heslo je chybné, nebo účet nesmí na tomto Macu používat Sdílení obrazovky."
+          }
+        }
+      }
+    },
+    "This Mac presented a different key than before. It may have been set up again, or another computer answers in its place. Connect only if you know why its key changed." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento Mac předložil jiný klíč než dříve. Mohl být znovu nastaven, nebo místo něj odpovídá jiný počítač. Připojte se, jen pokud víte, proč se jeho klíč změnil."
+          }
+        }
+      }
+    },
+    "This build cannot use the Keychain, so the password is asked for at every connection." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toto sestavení nemůže používat Klíčenku, proto heslo zadáte při každém připojení."
+          }
+        }
+      }
+    },
+    "This computer cannot draw the remote screen: Metal is not available." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento počítač nemůže vykreslit vzdálenou obrazovku: Metal není k dispozici."
+          }
+        }
+      }
+    },
+    "This computer cannot draw the remote screen: the app's Metal shaders did not compile." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento počítač nemůže vykreslit vzdálenou obrazovku: shadery Metal aplikace se nepodařilo přeložit."
+          }
+        }
+      }
+    },
+    "This computer could not keep up with the picture the Mac sent, so the session ended." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento počítač nestačil zpracovávat obraz, který Mac posílal, a proto relace skončila."
+          }
+        }
+      }
+    },
+    "This is not the name or address of a Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toto není název ani adresa Macu."
+          }
+        }
+      }
+    },
+    "This is the first connection to %@. Its key is %@. Later connections are checked against this key, so trust it only if you expect this Mac at this address." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toto je první připojení k %1$@. Jeho klíč je %2$@. Další připojení se s tímto klíčem porovnají, proto mu důvěřujte, jen pokud na této adrese očekáváte tento Mac."
+          }
+        }
+      }
+    },
+    "This version of macOS does not let Cue Screen take the system's shortcuts, so Command-Tab, Command-Space and the like stay with this Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tato verze macOS nedovolí Cue Screen převzít systémové zkratky, takže Command-Tab, Command-mezerník a podobné zkratky zůstávají na tomto Macu."
+          }
+        }
+      }
+    },
+    "Trust" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Důvěřovat"
+          }
+        }
+      }
+    },
+    "Trust this Mac?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Důvěřovat tomuto Macu?"
+          }
+        }
+      }
+    },
+    "User name" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uživatelské jméno"
+          }
+        }
+      }
+    },
+    "Waiting for the person at the Mac to accept…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Čeká se, až osoba u Macu žádost přijme…"
+          }
+        }
+      }
+    },
+    "Waking the Mac" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probuzení Macu"
+          }
+        }
+      }
+    },
+    "Waking the Mac…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probouzení Macu…"
+          }
+        }
+      }
+    },
+    "What you copy here can be pasted on the Mac, and what you copy on the Mac can be pasted here: text, rich text, HTML, links and images. The contents go over only when something pastes them, and never what an app marks as a password." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Co zkopírujete zde, můžete vložit na Macu, a co zkopírujete na Macu, můžete vložit zde: text, formátovaný text, HTML, odkazy a obrázky. Obsah se přenese, až když ho něco vkládá, a nikdy ne to, co aplikace označí jako heslo."
+          }
+        }
+      }
+    },
+    "When the Mac pastes what you copied here, macOS may ask whether Cue Screen may paste from the app you copied it in. To stop the question, allow Cue Screen in System Settings › Privacy & Security › Paste from Other Apps." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když Mac vkládá, co jste zkopírovali zde, může se macOS zeptat, zda smí Cue Screen vkládat z aplikace, ve které jste kopírovali. Aby se už neptal, povolte Cue Screen v Nastavení systému › Soukromí a zabezpečení › Vkládání z jiných aplikací."
+          }
+        }
+      }
+    },
+    "While a session window is in front, the keyboard's shortcuts — Command-Tab and Command-Space among them — go to the Mac. F1 stays with this Mac: it switches the window to full screen and back. The app's menus, the Session menu with Disconnect among them, are still there with the pointer." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je okno relace vpředu, jdou klávesové zkratky – mezi nimi Command-Tab a Command-mezerník – na Mac. F1 zůstává na tomto Macu: přepíná okno na celou obrazovku a zpět. Nabídky aplikace, mezi nimi nabídka Relace s příkazem Odpojit, jsou dál dostupné myší."
+          }
+        }
+      }
+    },
+    "While a session window is in full screen, the swipe up for Mission Control (with three or four fingers, as System Settings has it) shows Mission Control on the Mac, and swiping left or right switches the Mac's spaces; a swipe down then does nothing. This needs the Accessibility permission, which Cue Screen uses for nothing else." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je okno relace na celé obrazovce, přejetí nahoru pro Mission Control (třemi nebo čtyřmi prsty, podle Nastavení systému) zobrazí Mission Control na Macu a přejetí doleva nebo doprava přepne plochy Macu; přejetí dolů pak neudělá nic. Je k tomu potřeba oprávnění Zpřístupnění, které Cue Screen k ničemu jinému nepoužívá."
+          }
+        }
+      }
+    },
+    "macOS did not let Cue Screen take the gestures, so they stay with this Mac." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS nedovolil Cue Screen gesta převzít, a proto zůstávají na tomto Macu."
+          }
+        }
+      }
+    },
+    "macOS does not let Cue Screen read what you copy, so the Mac can paste only what it copied itself." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS nedovolí aplikaci Cue Screen číst, co zkopírujete, takže Mac může vložit jen to, co sám zkopíroval."
+          }
+        }
+      }
+    },
+    "macOS keeps these gestures for itself unless an app with the Accessibility permission takes them. Cue Screen takes only these swipes, only while a session window is in full screen, and sends the Mac the keys of Mission Control and of the spaces in their place. macOS asks next; you can turn the permission off at any time in System Settings › Privacy & Security › Accessibility." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS si tato gesta nechává pro sebe, pokud je nepřevezme aplikace s oprávněním Zpřístupnění. Cue Screen převezme jen tato přejetí, jen když je okno relace na celé obrazovce, a místo nich pošle na Mac klávesy pro Mission Control a plochy. Hned potom se zeptá macOS; oprávnění můžete kdykoli vypnout v Nastavení systému › Soukromí a zabezpečení › Zpřístupnění."
+          }
+        }
+      }
+    },
+    "macOS lets Cue Screen take the gestures only after it is relaunched, as the Accessibility permission came while it was running." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS dovolí aplikaci Cue Screen převzít gesta až po novém spuštění, protože oprávnění Zpřístupnění bylo uděleno za jejího běhu."
+          }
+        }
+      }
+    },
+    "own session" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vlastní relace"
+          }
+        }
+      }
+    },
+    "the person at the Mac" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "osoba u Macu"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

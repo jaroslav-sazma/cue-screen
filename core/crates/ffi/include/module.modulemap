@@ -1,0 +1,4 @@
+module CueCore {
+    header "cue_ffi.h"
+    export *
+}

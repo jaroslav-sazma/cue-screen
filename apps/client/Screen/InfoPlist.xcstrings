@@ -1,0 +1,31 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "shouldTranslate" : false
+    },
+    "CFBundleName" : {
+      "shouldTranslate" : false
+    },
+    "NSHumanReadableCopyright" : {
+      "shouldTranslate" : false
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Screen hledá ve vaší síti Macy se Sdílením obrazovky, probouzí je a připojuje se k těm, které zvolíte."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Screen finds the Macs with Screen Sharing on your network, wakes them and connects to the ones you choose."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

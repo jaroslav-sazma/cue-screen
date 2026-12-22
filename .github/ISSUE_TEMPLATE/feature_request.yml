@@ -1,0 +1,36 @@
+name: Feature request
+description: "Something Cue: Screen & Share or Cue: Detect & Display could do."
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues first — the idea may already be there. The apps work with the Screen Sharing built into macOS and talk to no server of their own; a request that needs analytics, an account, a server or another remote desktop protocol is unlikely to fit.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      multiple: true
+      options:
+        - "Cue: Screen & Share on a Mac"
+        - "Cue: Screen & Share on Android"
+        - "Cue: Detect & Display"
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: What are you trying to do, and where does the app get in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What the app could do
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead

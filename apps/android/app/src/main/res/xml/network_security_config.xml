@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The app makes no HTTP connection: the Rust core speaks the Screen Sharing protocol over its own
+  sockets, which this configuration does not govern, and encrypts the session itself. Cleartext
+  is refused so that no library could start one unnoticed.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

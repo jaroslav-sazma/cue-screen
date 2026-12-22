@@ -1,0 +1,19 @@
+/temp/
+/build/
+DerivedData/
+xcuserdata/
+.DS_Store
+*.profraw
+.claude/settings.local.json
+# The Android build's own state and secrets; its output goes to build/android/.
+/apps/android/.gradle/
+/apps/android/.kotlin/
+/apps/android/build-logic/.gradle/
+/apps/android/build-logic/.kotlin/
+/apps/android/local.properties
+/apps/android/keystore.properties
+/apps/android/.idea/
+# Gradle writes its problems report under the root project's own build folder.
+/apps/android/build/
+*.jks
+*.keystore

@@ -1,0 +1,91 @@
+Cue: Screen & Share (for macOS and Android) — a client for the Screen Sharing built into macOS
+Cue: Detect & Display (for macOS) — the display coordinator for the Mac being shared
+
+Copyright (C) 2026 Jaroslav Sazma
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, either version 3 of the
+License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program (the
+file LICENSE). If not, see <https://www.gnu.org/licenses/>.
+
+
+Additional terms under section 7 of the GNU GPL version 3
+---------------------------------------------------------
+
+These terms apply only to the material authored by the copyright holder above, not to any
+third-party material listed below.
+
+(a) Under section 7(c), a modified version you convey must be marked in reasonable ways as
+    different from the original version, for example with a name of its own and bundle
+    identifiers outside the app.cue namespace, and must not be presented as the original.
+
+(b) Under section 7(e), this license grants no rights under trademark law to the names "Cue:",
+    "Cue: Screen & Share", "Cue: Detect & Display", "Cue Screen" and "Cue Display" or to the Cue:
+    icon and logo.
+
+
+Third-party material
+--------------------
+
+Cue: Detect & Display uses only the system frameworks of macOS and redistributes no third-party
+code, assets or libraries.
+
+The Rust core of Cue: Screen & Share (core/) is built with crates from crates.io, at the versions
+that core/Cargo.lock pins. Each is under MIT or Apache-2.0, at the user's choice, except subtle,
+under BSD-3-Clause, rpassword and rtoolbox, under Apache-2.0 alone, and unicode-ident, whose data
+is also under Unicode-3.0; the full text of each license comes with the crate's source.
+
+libz-sys links the zlib of the system, which on macOS is part of macOS and is not redistributed;
+on a system without one it builds the copy of zlib it carries, under the zlib License.
+
+The app Cue Screen links the core statically, through its C interface core/crates/ffi, and so
+contains the crates that cue-ffi uses on Apple silicon, not rpassword, rtoolbox and the others that
+only screenctl or the tests use; apart from them it uses only the system frameworks of macOS. The
+file THIRD-PARTY-LICENSES.txt, in the app's Contents/Resources folder and on its disk image, names
+each crate the app contains with its version, license and repository and holds the full texts of
+their licenses and notices; tools/third-party-licenses.sh makes it from the crates' sources when
+the app is built.
+
+The Android app of Cue: Screen & Share (apps/android) loads the same core as a shared library,
+libcue_ffi.so, built for arm64-v8a and x86_64 with the crates that cue-ffi uses on Android, the jni
+crate and the crates it uses among them, under MIT or Apache-2.0, at the user's choice, with the
+same exceptions, subtle and unicode-ident. It links the zlib of the Android system, which is not
+redistributed. The file THIRD-PARTY-LICENSES.txt in the app's assets/licenses/, beside LICENSE,
+NOTICE and the folder LICENSES/ with every standard license text of this repository, names each of
+those crates with its version, license and repository and holds the full texts of their licenses and
+notices; the app's Open-source licenses screen shows them all. The app also contains libraries of
+Android Jetpack (AndroidX, Jetpack Compose, Navigation 3, DataStore and Lifecycle), the Kotlin
+standard library, kotlinx.coroutines and kotlinx.serialization, and Okio, Guava's ListenableFuture,
+JSpecify and the JetBrains Java Annotations, which those libraries use, all under the Apache License
+2.0, whose text is in LICENSES/Apache-2.0.txt.
+
+The implementation of Apple's protocol in core/crates/rfb follows the protocol documentation of
+these projects and adapts message layouts and constants from it, and its decoder of Apple's Adaptive
+tiles, core/crates/rfb/src/mvs.rs, is adapted, with its synthetic tests, from OpenSSC's
+crates/rfb-proto/src/mvs.rs, under the MIT License:
+
+  zDesk, https://github.com/andrewtheguy/zdesk — Copyright (c) 2026 Andrew Chen
+  OpenSSC, https://github.com/tai/openssc — Copyright (c) 2026 Taisuke Yamada
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+  and associated documentation files (the "Software"), to deal in the Software without
+  restriction, including without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+  BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+  DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

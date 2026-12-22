@@ -1,0 +1,52 @@
+[workspace]
+resolver = "3"
+members = ["crates/ffi", "crates/rfb", "crates/screenctl"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/jaroslav-sazma/cue-screen"
+publish = false
+
+[workspace.dependencies]
+cue-rfb = { path = "crates/rfb" }
+aes = { version = "0.9.4", features = ["zeroize"] }
+crypto-bigint = { version = "0.7.12", features = ["zeroize"] }
+# The system's zlib: Apple's inflates the Mac's rectangles fastest (see CONTRIBUTING.md).
+flate2 = { version = "1.1.11", default-features = false, features = ["zlib"] }
+getrandom = { version = "0.4.4", features = ["sys_rng"] }
+hex = "0.4.3"
+hmac = { version = "0.13.0", features = ["zeroize"] }
+jni = "0.22.5"
+libc = "0.2.191"
+pbkdf2 = { version = "0.13.0", default-features = false, features = ["hmac"] }
+rand_core = "0.10.1"
+rpassword = "7.5.5"
+rsa = { version = "0.10.0", default-features = false, features = ["std", "encoding", "pkcs1v15"] }
+sha1 = { version = "0.11.0", features = ["zeroize"] }
+sha2 = { version = "0.11.3", features = ["zeroize"] }
+signal-hook = { version = "0.4.6", default-features = false }
+socket2 = "0.6.7"
+subtle = "2.6.1"
+thiserror = "2.0.21"
+zeroize = { version = "1.9.2", features = ["derive"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# Unoptimized big-integer and RSA code makes the handshake tests crawl, and an unoptimized
+# decoder makes a Debug build of the app fall behind the Mac.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package.cue-rfb]
+opt-level = 2

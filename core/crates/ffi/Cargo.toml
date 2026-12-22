@@ -1,0 +1,49 @@
+[package]
+name = "cue-ffi"
+description = "The C interface of the Rust core of Cue: Screen & Share, which owns the connection"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+name = "cue_ffi"
+# The macOS app links the static library; the rlib lets the tests call the C interface from Rust.
+# The Android app's shared library is built by tools/build-android-core.sh alone, with
+# `cargo rustc --crate-type cdylib`, so that no other build links one.
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+cue-rfb.workspace = true
+getrandom.workspace = true
+libc.workspace = true
+rand_core.workspace = true
+# "all" for the keepalive's probe count.
+socket2 = { workspace = true, features = ["all"] }
+zeroize.workspace = true
+
+# The Android app's binding, src/android.rs, which only an Android build compiles.
+[target.'cfg(target_os = "android")'.dependencies]
+jni.workspace = true
+
+[dev-dependencies]
+aes.workspace = true
+crypto-bigint.workspace = true
+flate2.workspace = true
+hex.workspace = true
+rsa.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+
+# The one crate of the workspace with `unsafe`: the C and JVM boundaries and two socket and thread
+# options have no safe form. Denied rather than forbidden, so that only the modules that need it
+# allow it.
+[lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+undocumented_unsafe_blocks = "warn"

@@ -1,0 +1,64 @@
+[versions]
+# The versions follow the owner's other Android app, Cue: React & Act, so that the two move
+# together; see CONTRIBUTING.md, "Cue: Screen & Share on Android".
+kotlin = "2.5.0"
+agp = "9.5.3"
+# The BOM holds material3 1.5.0, with the expressive components stable, together with the whole
+# Compose UI 1.13.1 stack.
+composeBom = "2026.12.00"
+navigation3 = "1.2.2"
+coroutines = "1.11.0"
+serialization = "1.13.0"     # kotlinx-serialization-json
+datastore = "1.3.0"
+lifecycle = "2.11.1"
+junit5 = "6.1.3"             # JUnit 6 (org.junit:junit-bom) — Jupiter API and platform
+detekt = "1.23.8"
+licensee = "1.14.1"
+androidxActivity = "1.13.0"
+androidxCore = "1.20.0"
+androidxTestJunit = "1.3.0"  # androidx.test.ext:junit — the JUnit 4 runner of the instrumented tests
+androidxTestRunner = "1.7.0"
+# The NDK the Rust core is linked with (tools/build-android-core.sh), installed by the SDK manager.
+ndk = "27.1.12297006"
+
+[libraries]
+# The BOM drives the version of every Compose artifact — none of them is pinned by hand.
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "androidxCore" }
+navigation3-runtime = { group = "androidx.navigation3", name = "navigation3-runtime", version.ref = "navigation3" }
+navigation3-ui = { group = "androidx.navigation3", name = "navigation3-ui", version.ref = "navigation3" }
+kotlinx-serialization-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-core", version.ref = "serialization" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "serialization" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }
+lifecycle-process = { group = "androidx.lifecycle", name = "lifecycle-process", version.ref = "lifecycle" }
+datastore = { group = "androidx.datastore", name = "datastore", version.ref = "datastore" }
+junit5-bom = { group = "org.junit", name = "junit-bom", version.ref = "junit5" }          # the BOM drives the versions below
+junit5-api = { group = "org.junit.jupiter", name = "junit-jupiter-api" }
+junit5-engine = { group = "org.junit.jupiter", name = "junit-jupiter-engine" }
+junit5-params = { group = "org.junit.jupiter", name = "junit-jupiter-params" }
+junit5-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher" }
+androidx-test-ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxTestJunit" }
+androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
+# A classpath dependency that raises KGP above the version built into AGP 9.
+kotlin-gradle-plugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+# For build-logic only, compile-only: the convention plugins find these classes at run time on the
+# root build's classpath, which declares the plugins, so they never load a second copy.
+android-gradle-api = { group = "com.android.tools.build", name = "gradle-api", version.ref = "agp" }
+detekt-gradle-plugin = { group = "io.gitlab.arturbosch.detekt", name = "detekt-gradle-plugin", version.ref = "detekt" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+# org.jetbrains.kotlin.android is deliberately unused: AGP 9 compiles Kotlin itself. KGP is raised
+# through a classpath dependency in the root build.
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+licensee = { id = "app.cash.licensee", version.ref = "licensee" }

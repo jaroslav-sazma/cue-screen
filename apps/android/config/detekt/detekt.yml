@@ -1,0 +1,25 @@
+# Deviations from the detekt default configuration only (buildUponDefaultConfig = true).
+style:
+  MaxLineLength:
+    maxLineLength: 120 # kept in sync with .editorconfig
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreAnnotated: ['Composable', 'Preview']
+  ForbiddenImport:
+    active: true
+    imports:
+      - value: 'androidx.compose.runtime.collectAsState'
+        reason: 'A composition outlives onStop. Use collectAsStateWithLifecycle so nothing keeps running in the background.'
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable'] # composable functions are named in PascalCase
+    excludes: ['**/test/**', '**/androidTest/**']
+  TopLevelPropertyNaming:
+    ignoreAnnotated: ['Composable']
+
+complexity:
+  LongParameterList:
+    ignoreAnnotated: ['Composable'] # a composable API typically has many parameters with defaults
+  TooManyFunctions:
+    excludes: ['**/test/**', '**/androidTest/**']

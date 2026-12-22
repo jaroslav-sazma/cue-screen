@@ -1,0 +1,61 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "semanticCommits": "enabled",
+  "labels": ["dependencies"],
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["dependencies", "security"]
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 6am on the first day of the month"]
+  },
+  "packageRules": [
+    {
+      "description": "The Android app's libraries keep the versions of Cue: React & Act where the two share one (CONTRIBUTING.md): an update is merged here only together with the same update there.",
+      "matchFileNames": ["apps/android/**"],
+      "addLabels": ["android"]
+    },
+    {
+      "description": "jni is compiled only for Android, so only the Android build (Gradle, or cargo ndk clippy) tests an update of it.",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["jni"],
+      "addLabels": ["android"]
+    },
+    {
+      "description": "detekt 1.23.8 cannot run on JDK 25 or newer, and detekt 2 changes its configuration: a major update is a deliberate manual change, as in Cue: React & Act.",
+      "matchPackageNames": ["io.gitlab.arturbosch.detekt", "io.gitlab.arturbosch.detekt:*"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "The Kotlin plugins and kotlin-gradle-plugin share the catalog's kotlin version; without one group Renovate opens a pull request for the plugins and another for the library, both making the same change.",
+      "matchPackageNames": ["org.jetbrains.kotlin:*", "org.jetbrains.kotlin.*"],
+      "groupName": "kotlin"
+    },
+    {
+      "description": "The Android Gradle plugins and gradle-api share the catalog's agp version.",
+      "matchPackageNames": [
+        "com.android.application",
+        "com.android.application:*",
+        "com.android.library",
+        "com.android.library:*",
+        "com.android.tools.build:*"
+      ],
+      "groupName": "agp"
+    },
+    {
+      "description": "The daemon JVM moves only together with CUE_JVM_TARGET in build-logic and with detekt, which cannot run on 25 or newer.",
+      "matchDatasources": ["java-version"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "The RustCrypto crates share digest, rand_core and crypto-bigint; one of them updated alone does not build.",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["aes", "crypto-bigint", "getrandom", "hmac", "pbkdf2", "rand_core", "rsa", "sha1", "sha2"],
+      "groupName": "RustCrypto"
+    }
+  ]
+}

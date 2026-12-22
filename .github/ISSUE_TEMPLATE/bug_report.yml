@@ -1,0 +1,83 @@
+name: Bug report
+description: "Something in Cue: Screen & Share or Cue: Detect & Display does not work the way the README says it should."
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **A security problem does not belong here.** Report it privately as described in SECURITY.md — a public issue shows it to everyone before a fix exists.
+
+        An issue is public. A screenshot of a session shows what is on the Mac, and a log can name your Macs and their addresses: remove anything private before you attach it.
+  - type: checkboxes
+    id: supported
+    attributes:
+      label: Supported versions
+      description: The apps do not run on older versions, and no build for them is planned.
+      options:
+        - label: "The Mac I connect to has Apple silicon and macOS 27 or later, and Cue: Screen & Share, if I use it, runs on a Mac with Apple silicon and macOS 27 or later or on a phone with Android 17 or later."
+          required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - "Cue: Screen & Share on a Mac"
+        - "Cue: Screen & Share on Android"
+        - "Cue: Detect & Display"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: "On a Mac, Cue Screen › About Cue Screen or Cue Display › About Cue Display. On Android, ⋮ at the top of Your Macs › About Cue: Screen & Share. Say where you installed it from, or the commit you built."
+      placeholder: 1.0.0 (1) from Google Play
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: The device you connect from
+      description: "The Mac or phone with its system version; for Cue: Detect & Display, also the app you connect with."
+      placeholder: Pixel 10 Pro, Android 17, BP4A.261005.001
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: The Mac you connect to
+      description: "For Cue: Detect & Display, also the monitors attached to it."
+      placeholder: Mac mini (M4), macOS 27.1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Right after the problem: on a Mac, run `/usr/bin/log show --last 15m --info --predicate 'subsystem == \"app.cue.screen\"'` in Terminal, or with `app.cue.display` for Cue: Detect & Display; on Android, connect the phone to a computer and run `adb logcat -d -s CueScreen AndroidRuntime DEBUG`."
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
