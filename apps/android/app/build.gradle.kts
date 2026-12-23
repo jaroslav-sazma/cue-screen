@@ -28,8 +28,8 @@ android {
         // Semantic Versioning; the code rises by one with every build handed out, on GitHub and on
         // Play alike, from 1. Codes from 100000 up are kept for other form factors under the same
         // listing, as Cue: React & Act keeps them (CONTRIBUTING.md, "Release", "The Android app").
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // The ABIs the Rust core is built for (tools/build-android-core.sh); a library that brings
         // others would make the app install where the core cannot load.
