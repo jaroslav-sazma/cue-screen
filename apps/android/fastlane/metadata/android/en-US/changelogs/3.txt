@@ -1,0 +1,1 @@
+Ending a session is quicker: with the phone's bars hidden, a first swipe back shows them and a second one now disconnects without asking. The navigation bar's back button and Back from a keyboard or a mouse still ask first. Nothing else changes; your Macs and saved passwords carry over.
