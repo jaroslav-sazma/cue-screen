@@ -56,8 +56,8 @@ private fun screenChange() = ContentTransform(
 
 // The list of Macs first; the session screen is shown while a session is on, or away while the app
 // is in the background, and only then: the session's phase drives that part of the back stack.
-// Going back from the session asks first (SessionScreen); should the back stack take it anyway, the
-// session disconnects.
+// Going back from the session disconnects it or asks first (SessionScreen); should the back stack
+// take it anyway, the session disconnects.
 @Composable
 fun CueScreenApp(settings: SettingsStore, sessions: SessionController, discovery: MacDiscovery) {
     val phase by sessions.phase.collectAsStateWithLifecycle()

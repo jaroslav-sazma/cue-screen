@@ -1,6 +1,5 @@
 package app.cue.screen.ui
 
-import androidx.activity.compose.BackHandler
 import androidx.activity.compose.LocalActivity
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -74,9 +73,9 @@ import app.cue.screen.session.SessionPhase
 // The session full screen: the Mac's picture edge to edge with the system bars hidden until a
 // swipe shows them for a moment, the state of the connection over it until the picture streams,
 // and at the bottom left the keyboard's button with the choice of the Mac's display beside it.
-// The screen stays on while it shows. Going back asks before it disconnects. It also shows a
-// session the app left, which connects again when the app comes back, and asks for the password
-// then if none is saved.
+// The screen stays on while it shows. A swipe back disconnects, since with the bars hidden a first
+// swipe only shows them; any other Back asks first. It also shows a session the app left, which
+// connects again when the app comes back, and asks for the password then if none is saved.
 @Composable
 fun SessionScreen(phase: SessionPhase, sessions: SessionController) {
     Immersive()
@@ -85,7 +84,7 @@ fun SessionScreen(phase: SessionPhase, sessions: SessionController) {
     var confirming by rememberSaveable { mutableStateOf(false) }
     var tooLarge by remember(active?.feed) { mutableStateOf<TooLarge?>(null) }
     var unavailable by remember { mutableStateOf(false) }
-    BackHandler { confirming = true }
+    SessionBack(onSwipe = sessions::disconnect, onOther = { confirming = true })
     val keyboard = rememberSessionKeyboard(sessions, active?.feed)
     var coverTop by remember { mutableStateOf<Float?>(null) }
     val layout = active?.layout

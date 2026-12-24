@@ -228,8 +228,8 @@ keyboard.
   Android asks whether Cue: Screen & Share may reach devices on that network. A Mac reached through
   a VPN needs nothing.
 - The phone's bars are hidden. A swipe in from an edge shows them for a moment and never moves the
-  picture; going back, by a further swipe from the left or right edge or the back button, asks
-  before it disconnects.
+  picture. A further swipe from the left or right edge goes back and disconnects; the navigation
+  bar's back button, or Back from a keyboard or a mouse, asks first.
 - The screen stays on while a session shows, and the list of recent apps shows no picture of the
   session.
 - Leaving the app disconnects at once. Coming back connects again to the same Mac, by itself with a
@@ -288,7 +288,8 @@ gestures, and there are no others:
 - The app asks the keyboard for no suggestions and not to learn from what you type, which may be a
   password. The keyboard app is still yours to choose, and it sees everything you type.
 - A hardware keyboard types too once the keyboard's button has been tapped: Ctrl is ⌃, Alt ⌥, and
-  Meta or Search ⌘ where Android leaves that key to the app.
+  Meta or Search ⌘ where Android leaves that key to the app. Android keeps Meta-Backspace and Meta-←
+  as Back, which asks before it disconnects.
 - A character the Mac cannot type, such as an emoji in some apps, is left out.
 
 ### Waking a sleeping Mac

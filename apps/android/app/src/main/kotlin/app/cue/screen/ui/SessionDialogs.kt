@@ -1,5 +1,7 @@
 package app.cue.screen.ui
 
+import androidx.activity.BackEventCompat
+import androidx.activity.compose.PredictiveBackHandler
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.text.input.TextFieldState
@@ -23,6 +25,18 @@ import app.cue.screen.designsystem.Spacing
 import app.cue.screen.screencore.ConnectRequest
 
 // The questions the session screen asks.
+
+// A Back without an edge comes from a key, a mouse or the navigation bar's button; a keyboard sends
+// one for Meta-Backspace, Meta-Left and an Escape nothing took. The flow leaves out the start's
+// event: a swipe's edge comes with the progress the system sends right after it, a key sends none.
+@Composable
+internal fun SessionBack(onSwipe: () -> Unit, onOther: () -> Unit) {
+    PredictiveBackHandler { progress ->
+        var swiped = false
+        progress.collect { swiped = swiped || it.swipeEdge != BackEventCompat.EDGE_NONE }
+        if (swiped) onSwipe() else onOther()
+    }
+}
 
 @Composable
 internal fun DisconnectDialog(onAnswer: (Boolean) -> Unit) {
