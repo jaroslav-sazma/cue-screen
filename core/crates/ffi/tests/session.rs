@@ -531,6 +531,11 @@ impl Mac {
         loop {
             match self.stream.read(&mut buffer) {
                 Ok(0) => {
+                    // Now and then macOS reports a reset only as the end of the stream; the socket
+                    // has no peer any more then, while after a plain close it still has one.
+                    if self.stream.peer_addr().is_err() {
+                        return Err(io::ErrorKind::ConnectionReset.into());
+                    }
                     // The reset follows the end of the stream once the session thread drops the
                     // socket, which a loaded test machine can delay well past half a second.
                     let at = *ended.get_or_insert_with(Instant::now);
